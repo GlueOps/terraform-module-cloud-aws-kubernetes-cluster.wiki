@@ -18,7 +18,7 @@ _Learn more:_
 
 # Environment Variables / AWS Authentication for terraform AWS Provider and AWS CLI
 
-- We recommend creating a `.env` file with these values for future use but export the following using the IAM user Access Key and Secret from earlier:
+- We recommend creating a `.env` file with these values for future use but export the following using the IAM user Access Key and Secret from earlier. The region should be whatever your preferred AWS region is:
 
 ```bash
 export AWS_ACCESS_KEY_ID=XXXXXXXXXXXXXXXXXXXXXX
