@@ -18,15 +18,14 @@ _Learn more:_
 
 # Environment Variables / AWS Authentication for terraform AWS Provider and AWS CLI
 
-- We recommend creating a `.env` file with these values for future use but export the following using the IAM user/key, role ARN from earlier:
+- We recommend creating a `.env` file with these values for future use but export the following using the IAM user Access Key and Secret from earlier:
 
 ```bash
 export AWS_ACCESS_KEY_ID=XXXXXXXXXXXXXXXXXXXXXX
 export AWS_SECRET_ACCESS_KEY=XXXXXXXXXXXXXXXXXXXXXX
 export AWS_DEFAULT_REGION=us-west-2
-export AWS_ROLE_ARN=arn:aws:iam::XXXXXXXXXXXXXXXXXXXXXX:role/glueops-captain
 ```
 
 _Learn more:_
 - https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html
-- https://registry.terraform.io/providers/hashicorp/aws/latest/docs#assume-role-with-web-identity-configuration-reference
+
