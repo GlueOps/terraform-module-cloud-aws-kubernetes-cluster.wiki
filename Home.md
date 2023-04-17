@@ -8,7 +8,7 @@
 
 4. Keep track of the IAM user accesskey/secret as well as the IAM Role ARN (Amazon Resource Name) as you will need these 3 values when setting your cluster.
 
-Learn more:
+_Learn more:_
 - https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html
 - https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_accounts_create.html
 - https://repost.aws/knowledge-center/create-and-activate-aws-account
@@ -16,7 +16,7 @@ Learn more:
 - https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html
 
 
-# Environment Variables / AWS Authentication
+# Environment Variables / AWS Authentication for terraform AWS Provider and AWS CLI
 
 - We recommend creating a `.env` file with these values for future use but export the following using the IAM user/key, role ARN from earlier:
 
@@ -27,4 +27,6 @@ export AWS_DEFAULT_REGION=us-west-2
 export AWS_ROLE_ARN=arn:aws:iam::XXXXXXXXXXXXXXXXXXXXXX:role/glueops-captain
 ```
 
-
+_Learn more:_
+- https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html
+- https://registry.terraform.io/providers/hashicorp/aws/latest/docs#assume-role-with-web-identity-configuration-reference
