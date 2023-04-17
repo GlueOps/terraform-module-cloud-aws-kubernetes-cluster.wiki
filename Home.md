@@ -1,6 +1,6 @@
-# AWS Account Setup
+# Account Setup
 
-1. Create a **new** AWS account underneath your existing AWS Organization
+1. Create a **new** AWS account underneath your **existing** AWS Organization
 2. Request via AWS Support or your account representative from AWS that they "activate" your account. This can take hours if not, 10+ days to finish activating. This is entirely based on your AWS Account History so if you have an AWS representative, it helps to ask them to "Activate" your account. As they might be able to get it done faster.
 3. While you wait on activation you can continue to create your IAM role and IAM User.
 * For the IAM user, within your sub account create an IAM user/key with full "Administrator Access".
@@ -16,6 +16,15 @@ Learn more:
 - https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html
 
 
+# Environment Variables / AWS Authentication
 
+- We recommend creating a `.env` file with these values for future use but export the following using the IAM user/key, role ARN from earlier:
+
+```bash
+export AWS_ACCESS_KEY_ID=XXXXXXXXXXXXXXXXXXXXXX
+export AWS_SECRET_ACCESS_KEY=XXXXXXXXXXXXXXXXXXXXXX
+export AWS_DEFAULT_REGION=us-west-2
+export AWS_ROLE_ARN=arn:aws:iam::XXXXXXXXXXXXXXXXXXXXXX:role/glueops-captain
+```
 
 
