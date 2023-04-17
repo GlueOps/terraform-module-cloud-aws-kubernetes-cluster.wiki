@@ -35,7 +35,9 @@ _Learn more:_
 
 # Post Deployment
 
-## Creating a Kubeconfig
+## Accessing your Kubernetes Cluster
+
+### Create a kubeconfig
 
 - You need your environment variables (`.env`) to be set before you can run the command below.
 
