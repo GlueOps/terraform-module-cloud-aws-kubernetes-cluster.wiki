@@ -32,6 +32,7 @@ export AWS_DEFAULT_REGION=us-west-2
 
 _Learn more:_
 - https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html
+- https://registry.terraform.io/providers/hashicorp/aws/latest/docs#authentication-and-configuration
 
 # Post Deployment
 
