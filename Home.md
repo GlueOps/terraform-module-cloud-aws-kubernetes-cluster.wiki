@@ -4,7 +4,7 @@
 2. Request via AWS Support or your account representative from AWS that they "activate" your account. This can take hours if not, 10+ days to finish activating. This is entirely based on your AWS Account History so if you have an AWS representative, it helps to ask them to "Activate" your account. As they might be able to get it done faster.
 3. While you wait on activation you can continue to create your IAM role and IAM User.
 * For the IAM user, within your sub account create an IAM user/key with full "Administrator Access".
-* For the IAM role, you will need to make it assumable by the IAM User you just created and grant the role full "Administrator Access". [here is a video on how to create the role](https://user-images.githubusercontent.com/6570292/232579051-d9e3dc64-9240-47c9-97cf-4c470ac3bbf6.mp4). 
+* For the IAM role, you will need to make it assumable by the IAM User you just created and grant the role full "Administrator Access". [Here is a video on how to create the role](https://user-images.githubusercontent.com/6570292/232579051-d9e3dc64-9240-47c9-97cf-4c470ac3bbf6.mp4). 
 
 4. Keep track of the IAM user accesskey/secret as well as the IAM Role ARN (Amazon Resource Name) as you will need these 3 values when setting your cluster.
 
