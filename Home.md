@@ -34,6 +34,36 @@ _Learn more:_
 - https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html
 - https://registry.terraform.io/providers/hashicorp/aws/latest/docs#authentication-and-configuration
 
+# Deployment
+
+- You need to deploy the base cluster first (see the example usage of the module and keep the node pools commented out).
+- Once you deploy the EKS cluster by itself you need to setup calico CNI:
+  - Authenticate to the cluster as shown in the `Create a kubeconfig` section of this page
+  - Delete thh existing AWS Daemonset:
+```bash
+kubectl delete daemonset -n kube-system aws-node
+```
+  - Create a values.yaml (confirm the CIDR to use but in most cases this default will be fine):
+```yaml
+installation:
+  kubernetesProvider: EKS
+  cni:
+    type: Calico
+  calicoNetwork:
+    bgp: Disabled
+    ipPools:
+    - cidr: 172.16.0.0/16
+      encapsulation: VXLAN
+```
+ - Install the CNI:
+```bash
+helm repo add projectcalico https://docs.tigera.io/calico/charts
+helm repo update
+helm install calico projectcalico/tigera-operator --version v3.25.1 --namespace tigera-operator -f values.yaml --create-namespace
+```
+ - Lastly, deploy a nodepool and you will be all set.
+
+
 # Post Deployment
 
 ## Accessing your Kubernetes Cluster
