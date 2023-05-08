@@ -61,7 +61,7 @@ helm repo add projectcalico https://docs.tigera.io/calico/charts
 helm repo update
 helm install calico projectcalico/tigera-operator --version v3.25.1 --namespace tigera-operator -f values.yaml --create-namespace
 ```
- - Lastly, deploy a nodepool and you will be all set.
+ - Lastly, deploy a nodepool via terraform (remove the comments) and you will be all set.
 
 
 # Post Deployment
