@@ -83,17 +83,17 @@ podLabels: {}
 # Image and registry configuration for the tigera/operator pod.
 tigeraOperator:
   image: tigera/operator
-  version: v1.30.0
+  version: v1.29.3
   registry: quay.io
 calicoctl:
   image: docker.io/calico/ctl
-  tag: v3.26.0
+  tag: v3.25.1
 ```
  - Install the CNI:
 ```bash
 helm repo add projectcalico https://docs.tigera.io/calico/charts
 helm repo update
-helm install calico projectcalico/tigera-operator --version v3.26.0 --namespace tigera-operator -f values.yaml --create-namespace
+helm install calico projectcalico/tigera-operator --version v3.25.1 --namespace tigera-operator -f values.yaml --create-namespace
 ```
  - Lastly, deploy a nodepool via terraform (remove the comments) and you will be all set.
 
