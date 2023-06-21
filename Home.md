@@ -83,11 +83,11 @@ podLabels: {}
 # Image and registry configuration for the tigera/operator pod.
 tigeraOperator:
   image: tigera/operator
-  version: v1.29.3
+  version: v1.30.4
   registry: quay.io
 calicoctl:
   image: docker.io/calico/ctl
-  tag: v3.25.1
+  tag: v3.26.1
 ```
  - Install the CNI:
 ```bash
