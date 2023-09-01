@@ -111,7 +111,7 @@ helm install calico projectcalico/tigera-operator --version v3.26.1 --namespace 
 - You need your environment variables (`.env`) to be set before you can run the command below.
 
 ```bash
- aws eks update-kubeconfig --region us-west-2 --name captain-cluster --role-arn arn:aws:iam::XXXXXXXXXXXXXXXXXXXXXX:role/captain-role
+ aws eks update-kubeconfig --region us-west-2 --name captain-cluster --role-arn arn:aws:iam::XXXXXXXXXXXXXXXXXXXXXX:role/glueops-captain-role
 ```
 
 _Learn more about the command:_
