@@ -44,55 +44,8 @@ _Learn more:_
 kubectl delete daemonset -n kube-system aws-node
 ```
   - Create a calico.yaml (confirm the CIDR to use but in most cases this default will be fine):
-```yaml
-installation:
-  enabled: true
-  kubernetesProvider: EKS
-  typhaMetricsPort: 9093
-  cni:
-    type: Calico
-  calicoNetwork:
-    bgp: Disabled
-    ipPools:
-    - cidr: 172.16.0.0/16
-      encapsulation: VXLAN
+https://github.com/GlueOps/terraform-module-cloud-aws-kubernetes-cluster/wiki/calico.yaml
 
-apiServer:
-  enabled: true
-
-# Resource requests and limits for the tigera/operator pod.
-resources: {}
-
-# Tolerations for the tigera/operator pod.
-tolerations:
-- effect: NoExecute
-  operator: Exists
-- effect: NoSchedule
-  operator: Exists
-- key: "glueops.dev/role"
-  operator: "Equal"
-  value: "glueops-platform"
-  effect: "NoSchedule" 
-
-# NodeSelector for the tigera/operator pod.
-nodeSelector:
-  kubernetes.io/os: linux
-
-# Custom annotations for the tigera/operator pod.
-podAnnotations: {}
-
-# Custom labels for the tigera/operator pod.
-podLabels: {}
-
-# Image and registry configuration for the tigera/operator pod.
-tigeraOperator:
-  image: tigera/operator
-  version: v1.30.5
-  registry: quay.io
-calicoctl:
-  image: docker.io/calico/ctl
-  tag: v3.26.1
-```
  - Install the CNI:
 ```bash
 helm repo add projectcalico https://docs.tigera.io/calico/charts
