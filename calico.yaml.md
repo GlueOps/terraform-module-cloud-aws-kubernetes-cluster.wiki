@@ -1,3 +1,4 @@
+```yaml
 installation:
   enabled: true
   kubernetesProvider: EKS
@@ -45,3 +46,4 @@ tigeraOperator:
 calicoctl:
   image: docker.io/calico/ctl
   tag: v3.26.1
+```
