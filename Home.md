@@ -47,11 +47,8 @@ kubectl delete daemonset -n kube-system aws-node
 https://github.com/GlueOps/terraform-module-cloud-aws-kubernetes-cluster/wiki/calico.yaml
 
  - Install the CNI:
-[```bash
-helm repo add projectcalico https://docs.tigera.io/calico/charts
-helm repo update
-helm install calico projectcalico/tigera-operator --version v3.26.1 --namespace tigera-operator -f calico.yaml --create-namespace
-```](https://github.com/GlueOps/terraform-module-cloud-aws-kubernetes-cluster/wiki/install-calico)
+https://github.com/GlueOps/terraform-module-cloud-aws-kubernetes-cluster/wiki/install-calico
+
  - Lastly, deploy a nodepool via terraform (remove the comments) and you will be all set.
 
 
