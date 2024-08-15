@@ -41,9 +41,9 @@ podLabels: {}
 # Image and registry configuration for the tigera/operator pod.
 tigeraOperator:
   image: tigera/operator
-  version: v1.32.5
+  version: v1.32.10
   registry: quay.io
 calicoctl:
   image: docker.io/calico/ctl
-  tag: v3.27.2
+  tag: v3.27.4
 ```
